@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:name=".Aplikacija"
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.NavigationShowcaseApp">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".DetailActivity"
+            android:label="@string/naslov_podrobnosti"
+            android:parentActivityName=".MainActivity" />
+        <activity
+            android:name=".ObrazecActivity"
+            android:label="@string/naslov_nov_termin"
+            android:parentActivityName=".MainActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".NastavitveActivity"
+            android:label="@string/naslov_nastavitve"
+            android:parentActivityName=".MainActivity" />
+        <activity
+            android:name=".PriljubljeniActivity"
+            android:label="@string/naslov_priljubljeni"
+            android:parentActivityName=".MainActivity" />
+    </application>
+
+</manifest>

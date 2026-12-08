@@ -1,0 +1,27 @@
+<resources>
+    <string-array name="kategorije">
+        <item>@string/kategorija_strojna</item>
+        <item>@string/kategorija_programska</item>
+        <item>@string/kategorija_omrezje</item>
+    </string-array>
+    <string-array name="zavihki">
+        <item>@string/zavihek_strojna</item>
+        <item>@string/zavihek_programska</item>
+        <item>@string/zavihek_omrezje</item>
+    </string-array>
+    <string-array name="nujnosti">
+        <item>@string/nujnost_nizka</item>
+        <item>@string/nujnost_srednja</item>
+        <item>@string/nujnost_visoka</item>
+    </string-array>
+    <string-array name="prikazi">
+        <item>@string/prikaz_seznam</item>
+        <item>@string/prikaz_mreza</item>
+    </string-array>
+    <string-array name="razvrstitve">
+        <item>@string/razvrsti_naslov_narascajoce</item>
+        <item>@string/razvrsti_naslov_padajoce</item>
+        <item>@string/razvrsti_datum</item>
+        <item>@string/razvrsti_nujnost</item>
+    </string-array>
+</resources>

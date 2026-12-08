@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group
+        android:id="@+id/skupina_navigacija"
+        android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_domov"
+            android:icon="@drawable/ic_domov"
+            android:title="@string/meni_domov" />
+        <item
+            android:id="@+id/nav_strojna"
+            android:icon="@drawable/ic_strojna"
+            android:title="@string/kategorija_strojna" />
+        <item
+            android:id="@+id/nav_programska"
+            android:icon="@drawable/ic_programska"
+            android:title="@string/kategorija_programska" />
+        <item
+            android:id="@+id/nav_omrezje"
+            android:icon="@drawable/ic_omrezje"
+            android:title="@string/kategorija_omrezje" />
+        <item
+            android:id="@+id/nav_priljubljeno"
+            android:icon="@drawable/ic_zvezda"
+            android:title="@string/meni_priljubljeno" />
+    </group>
+    <group android:id="@+id/skupina_ostalo">
+        <item
+            android:id="@+id/nav_nastavitve"
+            android:icon="@drawable/ic_nastavitve"
+            android:title="@string/meni_nastavitve" />
+        <item
+            android:id="@+id/nav_deli"
+            android:icon="@drawable/ic_deli"
+            android:title="@string/meni_deli_aplikacijo" />
+        <item
+            android:id="@+id/nav_o_aplikaciji"
+            android:icon="@drawable/ic_info"
+            android:title="@string/meni_o_aplikaciji" />
+    </group>
+</menu>
