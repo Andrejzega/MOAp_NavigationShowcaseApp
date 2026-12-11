@@ -14,7 +14,7 @@ public class KategorijeAdapter extends FragmentStateAdapter {
     @NonNull
     @Override
     public Fragment createFragment(int position) {
-        return KategorijaFragment.novFragment(position);
+        return KategorijaFragment.nov(position);
     }
 
     @Override

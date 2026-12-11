@@ -1,105 +1,30 @@
 <resources>
     <string name="app_name">Servis PC</string>
-    <string name="app_opis">Naročanje na servis računalnikov. Preglej termine po kategorijah, dodaj nov termin in ga po potrebi uredi, deli ali izbriši.</string>
-    <string name="app_podnaslov">Termini za servis računalnikov</string>
-    <string name="avtor">Andrej Zega</string>
+    <string name="app_opis">Pregled terminov za servis računalnikov po kategorijah.</string>
 
-    <string name="naslov_kategorije">Kategorije</string>
     <string name="zavihek_strojna">Strojna</string>
     <string name="zavihek_programska">Programska</string>
     <string name="zavihek_omrezje">Omrežja</string>
-    <string name="naslov_podrobnosti">Podrobnosti termina</string>
-    <string name="naslov_nov_termin">Nov termin</string>
-    <string name="naslov_uredi_termin">Uredi termin</string>
-    <string name="naslov_nastavitve">Nastavitve</string>
-    <string name="naslov_priljubljeni">Priljubljeni termini</string>
+    <string name="naslov_podrobnosti">Podrobnosti</string>
     <string name="naslov_o_aplikaciji">O aplikaciji</string>
 
     <string name="kategorija_strojna">Strojna oprema</string>
     <string name="kategorija_programska">Programska oprema</string>
     <string name="kategorija_omrezje">Omrežja in podatki</string>
 
-    <string name="domov_prihajajoci">Prihajajoči termini</string>
-    <string name="domov_kategorije">Kategorije</string>
-
     <string name="meni_domov">Domov</string>
-    <string name="meni_priljubljeno">Priljubljeno</string>
-    <string name="meni_nastavitve">Nastavitve</string>
-    <string name="meni_deli_aplikacijo">Deli aplikacijo</string>
     <string name="meni_o_aplikaciji">O aplikaciji</string>
-    <string name="meni_iskanje">Iskanje</string>
-    <string name="meni_dodaj">Dodaj termin</string>
-    <string name="meni_razvrsti">Razvrsti</string>
-    <string name="meni_prikaz">Seznam / mreža</string>
-    <string name="meni_samo_priljubljeni">Samo priljubljeni</string>
-    <string name="razvrsti_naslov_narascajoce">Naslov (A–Ž)</string>
-    <string name="razvrsti_naslov_padajoce">Naslov (Ž–A)</string>
-    <string name="razvrsti_datum">Datum termina</string>
-    <string name="razvrsti_nujnost">Nujnost</string>
-
-    <string name="kontekst_uredi">Uredi</string>
     <string name="kontekst_deli">Deli</string>
-    <string name="kontekst_izbrisi">Izbriši</string>
-    <string name="kontekst_priljubljeno">Priljubljeno</string>
     <string name="kontekst_kopiraj">Kopiraj</string>
-
     <string name="predal_odpri">Odpri meni</string>
     <string name="predal_zapri">Zapri meni</string>
 
-    <string name="polje_naslov">Naslov (npr. Menjava zaslona)</string>
-    <string name="polje_opis">Opis težave</string>
-    <string name="polje_stranka">Ime in priimek stranke</string>
-    <string name="polje_telefon">Telefonska številka</string>
-    <string name="polje_kategorija">Kategorija</string>
-    <string name="polje_nujnost">Nujnost</string>
-    <string name="polje_termin">Termin</string>
-    <string name="gumb_datum">Izberi datum</string>
-    <string name="gumb_ura">Izberi uro</string>
-    <string name="gumb_shrani">Shrani</string>
-    <string name="gumb_izbrisi">Izbriši</string>
-    <string name="gumb_preklici">Prekliči</string>
-    <string name="gumb_v_redu">V redu</string>
-
-    <string name="nujnost_nizka">Nizka</string>
-    <string name="nujnost_srednja">Srednja</string>
-    <string name="nujnost_visoka">Visoka</string>
-
     <string name="podrobnosti_opis">Opis</string>
-    <string name="podrobnosti_podatki">Podatki o terminu</string>
     <string name="podrobnosti_stranka">Stranka</string>
-    <string name="podrobnosti_telefon">Telefon</string>
-    <string name="podrobnosti_datum">Datum</string>
-    <string name="podrobnosti_ura">Ura</string>
-    <string name="podrobnosti_nujnost">Nujnost</string>
-    <string name="podrobnosti_kategorija">Kategorija</string>
-    <string name="podrobnosti_namig">Pridrži na vsebini za več možnosti.</string>
+    <string name="podrobnosti_datum">Termin</string>
 
-    <string name="nastavitve_tema">Temna tema</string>
-    <string name="nastavitve_pisava">Velikost pisave</string>
-    <string name="nastavitve_pisava_majhna">Majhna</string>
-    <string name="nastavitve_pisava_srednja">Srednja</string>
-    <string name="nastavitve_pisava_velika">Velika</string>
-    <string name="nastavitve_prikaz">Privzeti prikaz</string>
-    <string name="nastavitve_razvrscanje">Privzeto razvrščanje</string>
-    <string name="prikaz_seznam">Seznam</string>
-    <string name="prikaz_mreza">Mreža</string>
-
-    <string name="sporocilo_shranjeno">Termin je shranjen.</string>
-    <string name="sporocilo_posodobljeno">Termin je posodobljen.</string>
-    <string name="sporocilo_izbrisano">Termin je izbrisan.</string>
-    <string name="sporocilo_kopirano">Besedilo je kopirano v odložišče.</string>
-    <string name="sporocilo_dodano_priljubljeno">Dodano med priljubljene.</string>
-    <string name="sporocilo_odstranjeno_priljubljeno">Odstranjeno iz priljubljenih.</string>
-    <string name="sporocilo_nastavitve">Nastavitve so shranjene.</string>
-    <string name="napaka_obvezno">Polje je obvezno.</string>
-    <string name="napaka_telefon">Vnesi veljavno telefonsko številko.</string>
-    <string name="napaka_termin">Izberi datum in uro termina.</string>
-    <string name="napaka_obrazec">Preveri označena polja.</string>
-    <string name="prazno">Ni terminov.</string>
-    <string name="termin_cas">%1$s ob %2$s</string>
-    <string name="iskanje_namig">Išči po naslovu ali opisu</string>
-    <string name="izbrisi_vprasanje">Ali res želiš izbrisati termin \"%1$s\"?</string>
-    <string name="deli_aplikacijo_besedilo">Za naročanje na servis računalnika uporabljam aplikacijo Servis PC.</string>
+    <string name="gumb_v_redu">V redu</string>
     <string name="deli_z">Deli z</string>
-    <string name="o_aplikaciji_besedilo">Servis PC\nRazličica %1$s\n\nAvtor: %2$s\n\nAplikacija je namenjena servisu računalnikov za vodenje terminov strank. Termini so razdeljeni po kategorijah, lahko jih dodajamo, urejamo, brišemo, iščemo in delimo.</string>
+    <string name="sporocilo_kopirano">Kopirano v odložišče.</string>
+    <string name="o_aplikaciji_besedilo">Servis PC\nRazličica 1.1\nAvtor: Andrej Zega\n\nAplikacija prikazuje termine za servis računalnikov, razdeljene v tri kategorije.</string>
 </resources>

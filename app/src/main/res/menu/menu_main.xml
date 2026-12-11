@@ -2,54 +2,8 @@
 <menu xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto">
     <item
-        android:id="@+id/akcija_iskanje"
-        android:icon="@drawable/ic_iskanje"
-        android:title="@string/meni_iskanje"
-        app:actionViewClass="androidx.appcompat.widget.SearchView"
-        app:showAsAction="always|collapseActionView" />
-    <item
-        android:id="@+id/akcija_prikaz"
-        android:icon="@drawable/ic_mreza"
-        android:title="@string/meni_prikaz"
-        app:showAsAction="always" />
-    <item
-        android:id="@+id/akcija_dodaj"
-        android:icon="@drawable/ic_dodaj"
-        android:title="@string/meni_dodaj"
-        app:showAsAction="never" />
-    <item
-        android:id="@+id/akcija_razvrsti"
-        android:icon="@drawable/ic_razvrsti"
-        android:title="@string/meni_razvrsti"
-        app:showAsAction="never">
-        <menu>
-            <group android:checkableBehavior="single">
-                <item
-                    android:id="@+id/razvrsti_naslov_asc"
-                    android:title="@string/razvrsti_naslov_narascajoce" />
-                <item
-                    android:id="@+id/razvrsti_naslov_desc"
-                    android:title="@string/razvrsti_naslov_padajoce" />
-                <item
-                    android:id="@+id/razvrsti_datum"
-                    android:title="@string/razvrsti_datum" />
-                <item
-                    android:id="@+id/razvrsti_nujnost"
-                    android:title="@string/razvrsti_nujnost" />
-            </group>
-        </menu>
-    </item>
-    <item
-        android:id="@+id/akcija_samo_priljubljeni"
-        android:checkable="true"
-        android:title="@string/meni_samo_priljubljeni"
-        app:showAsAction="never" />
-    <item
-        android:id="@+id/akcija_nastavitve"
-        android:title="@string/meni_nastavitve"
-        app:showAsAction="never" />
-    <item
         android:id="@+id/akcija_o_aplikaciji"
+        android:icon="@drawable/ic_info"
         android:title="@string/meni_o_aplikaciji"
-        app:showAsAction="never" />
+        app:showAsAction="ifRoom" />
 </menu>

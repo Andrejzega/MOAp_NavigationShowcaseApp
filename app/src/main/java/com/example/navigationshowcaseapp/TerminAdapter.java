@@ -1,5 +1,6 @@
 package com.example.navigationshowcaseapp;
 
+import android.content.Intent;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -10,59 +11,38 @@ import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
 import java.util.ArrayList;
-import java.util.List;
 
-public class TerminAdapter extends RecyclerView.Adapter<TerminAdapter.Drzalo> {
+public class TerminAdapter extends RecyclerView.Adapter<TerminAdapter.ViewHolder> {
 
-    public interface Poslusalec {
-        void obKliku(Termin termin);
+    private ArrayList<Termin> termini;
+    private KategorijaFragment fragment;
 
-        void registriraj(View view);
-    }
-
-    private List<Termin> termini = new ArrayList<>();
-    private boolean mreza = false;
-    private float pisava = 15f;
-    private final Poslusalec poslusalec;
-
-    public TerminAdapter(Poslusalec poslusalec) {
-        this.poslusalec = poslusalec;
-    }
-
-    public void nastavi(List<Termin> termini, boolean mreza, float pisava) {
+    public TerminAdapter(ArrayList<Termin> termini, KategorijaFragment fragment) {
         this.termini = termini;
-        this.mreza = mreza;
-        this.pisava = pisava;
-        notifyDataSetChanged();
-    }
-
-    @Override
-    public int getItemViewType(int position) {
-        return mreza ? 1 : 0;
+        this.fragment = fragment;
     }
 
     @NonNull
     @Override
-    public Drzalo onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
-        int postavitev = viewType == 1 ? R.layout.item_termin_mreza : R.layout.item_termin;
-        View view = LayoutInflater.from(parent.getContext()).inflate(postavitev, parent, false);
-        poslusalec.registriraj(view);
-        return new Drzalo(view);
+    public ViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
+        View view = LayoutInflater.from(parent.getContext()).inflate(R.layout.item_termin, parent, false);
+        fragment.registerForContextMenu(view);
+        return new ViewHolder(view);
     }
 
     @Override
-    public void onBindViewHolder(@NonNull Drzalo h, int position) {
-        Termin t = termini.get(position);
-        h.slika.setImageResource(Termin.ikona(t.kategorija));
-        h.naslov.setText(t.naslov);
-        h.opis.setText(t.opis);
-        h.termin.setText(h.itemView.getContext().getString(R.string.termin_cas, Termin.lepDatum(t.datum), t.ura));
-        h.zvezda.setVisibility(t.priljubljen ? View.VISIBLE : View.GONE);
-        h.naslov.setTextSize(pisava + 2);
-        h.opis.setTextSize(pisava);
-        h.termin.setTextSize(pisava - 1);
-        h.itemView.setTag(t.id);
-        h.itemView.setOnClickListener(v -> poslusalec.obKliku(t));
+    public void onBindViewHolder(@NonNull ViewHolder holder, int position) {
+        Termin termin = termini.get(position);
+        holder.slika.setImageResource(Termin.ikona(termin.kategorija));
+        holder.naslov.setText(termin.naslov);
+        holder.opis.setText(termin.opis);
+        holder.datum.setText(termin.datum);
+        holder.itemView.setTag(termin);
+        holder.itemView.setOnClickListener(v -> {
+            Intent intent = new Intent(v.getContext(), DetailActivity.class);
+            intent.putExtra("indeks", Termin.termini.indexOf(termin));
+            v.getContext().startActivity(intent);
+        });
     }
 
     @Override
@@ -70,20 +50,18 @@ public class TerminAdapter extends RecyclerView.Adapter<TerminAdapter.Drzalo> {
         return termini.size();
     }
 
-    static class Drzalo extends RecyclerView.ViewHolder {
+    public static class ViewHolder extends RecyclerView.ViewHolder {
         ImageView slika;
-        ImageView zvezda;
         TextView naslov;
         TextView opis;
-        TextView termin;
+        TextView datum;
 
-        Drzalo(View view) {
+        public ViewHolder(View view) {
             super(view);
             slika = view.findViewById(R.id.slika);
-            zvezda = view.findViewById(R.id.zvezda);
             naslov = view.findViewById(R.id.naslov);
             opis = view.findViewById(R.id.opis);
-            termin = view.findViewById(R.id.termin);
+            datum = view.findViewById(R.id.datum);
         }
     }
 }
